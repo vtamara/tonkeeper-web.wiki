@@ -7,4 +7,5 @@
 | Token | Token | https://es.wikipedia.org/wiki/Token | It also could be "criptomoneda" (that is too long) |
 | Wallet | Billetera | | |
 | Wallet keys | Llaves de la billetera | | |
+| You | Usted | | We could use the informal way "tu" |
 
